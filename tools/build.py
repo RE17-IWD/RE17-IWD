@@ -17,9 +17,10 @@ BAR = 18
 WINDOWS = [
     ("safejew", "safejew.jpg", "safejew.org", 400, 225, None, 0.0),
     ("firstserve", "firstserve.png", "re17-iwd.github.io/FirstServe", 400, 225, None, 1.3),
-    ("legatum", "legatum.png", "legatum-rankings.pdf", 260, 195, (110, 0, 990, 660), 2.1),
-    ("conformal", "conformal.png", "scaffold-conformal.pdf", 260, 195, (80, 90, 1026, 800), 0.6),
-    ("potluck", "potluck.png", "potluck-block.vercel.app", 260, 195, (60, 0, 1020, 720), 3.0),
+    ("fourth-trimester", "fourth-trimester.png", "fourth-trimester-nine.vercel.app", 400, 225, None, 2.6),
+    ("potluck", "potluck.png", "potluck-block.vercel.app", 400, 225, None, 3.0),
+    ("legatum", "legatum.png", "legatum-rankings.pdf", 400, 225, (110, 0, 990, 495), 2.1),
+    ("conformal", "conformal.png", "scaffold-conformal.pdf", 400, 225, (80, 90, 1026, 622), 0.6),
 ]
 
 for name, picture, title, w, h, box, delay in WINDOWS:
